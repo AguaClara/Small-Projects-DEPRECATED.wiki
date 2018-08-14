@@ -1,4 +1,4 @@
-# The first time that small projects were done was in the Fall 2017 semester, the following is a list of some of those projects and at least one of their benefits to the AguaClara team.
+### The first time that small projects were done was in the Fall 2017 semester, the following is a list of some of those projects and at least one of their benefits to the AguaClara team.
 
 **Northeast Water Symposium:** Three members from the team wrote abstracts and traveled to a conference to present on AguaClara research. (Team benefit: Spreading knowledge about AguaClara)
 
