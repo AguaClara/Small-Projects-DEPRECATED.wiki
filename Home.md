@@ -2,7 +2,7 @@
 
 ### Here you will find more information about small project expectations and past small projects.
 
-The idea behind small projects is to generate progress within the team without putting the burden on any one person. Past projects have been in the general categories of trainings, increasing AguaClara's reach (no pun intended), increasing team productivity, and team bonding/social events. This is not an exhaustive list and there are many other categories of projects you can do. If you want some guidance on what to do check out the past projects wiki! If you don't have an idea for a small project that is okay, the team lead's have some projects that need assistance and you could also help another subteam lead on their idea!
+The idea behind small projects is to generate progress within the team without putting the burden on any one person. Past projects have been in the general categories of trainings, increasing AguaClara's reach (no pun intended), increasing team productivity, and team bonding/social events. This is not an exhaustive list and there are many other categories of projects you can do. If you want some guidance on what to do check out the past projects wiki! If you don't have an idea for a small project that is okay, the team lead's have some projects that need assistance and you could also help another subteam lead on their idea! To sign up for a project assign yourself to it.
 
 We will be managing all small projects by using the issues tab! Each new small project should be it's own issue with the member(s) of the team assigned to it and also be given a deadline for completion.
 
